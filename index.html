@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AADYON - Future of Robotics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Iceland&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon">
+                <!-- <i class="fas fa-robot"></i> -->
+                <img src="logo.jpeg" alt="" height="50" width="50" style="border-radius: 50px;">
+            </div>
+            <div class="logo-text">AADYON</div>
+        </div>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav>
+            <ul id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Robots</a></li>
+                <li><a href="index.html#technology">Technology</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Carousel -->
+    <section class="hero-section" id="home">
+        <div class="carousel-container">
+            <!-- Slide 1 -->
+            <div class="carousel-slide active">
+                <div class="slide-bg" style="background-image: url('car.jpeg');"></div>
+                <div class="slide-content">
+                    <h1 class="slide-title">Future of Robotics</h1>
+                    <p class="slide-text">Revolutionizing industries with advanced AI-powered robotic solutions that
+                        increase efficiency, reduce costs, and transform how we work and live.</p>
+                    <a href="about.html" class="cta-button">Explore More</a>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide">
+                <div class="slide-bg" style="background-image: url('carrobo.jpeg');"></div>
+                <div class="slide-content">
+                    <h1 class="slide-title">Industrial Automation</h1>
+                    <p class="slide-text">State-of-the-art robotic systems designed for precision manufacturing,
+                        logistics, and hazardous environment operations with 99.9% accuracy.</p>
+                    <a href="products.html" class="cta-button">View Robots</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide">
+                <div class="slide-bg" style="background-image: url('Dog.jpeg');"></div>
+                <div class="slide-content">
+                    <h1 class="slide-title">AI Integration</h1>
+                    <p class="slide-text">Combining machine learning algorithms with robotic hardware to create
+                        intelligent systems capable of adaptive learning and decision making.</p>
+                    <a href="index.html#technology" class="cta-button">Learn Technology</a>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-slide">
+                <div class="slide-bg" style="background-image: url('human.jpeg');"></div>
+                <div class="slide-content">
+                    <h1 class="slide-title">Human-Robot Collaboration</h1>
+                    <p class="slide-text">Developing safe and intuitive collaborative robots (cobots) that work
+                        alongside humans to enhance productivity and creativity.</p>
+                    <a href="index.html#contact" class="cta-button">Contact Us</a>
+                </div>
+            </div>
+
+            <!-- Carousel Navigation -->
+            <div class="carousel-nav">
+                <button class="carousel-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Carousel Dots -->
+            <div class="carousel-controls">
+                <div class="carousel-dot active" data-slide="0"></div>
+                <div class="carousel-dot" data-slide="1"></div>
+                <div class="carousel-dot" data-slide="2"></div>
+                <div class="carousel-dot" data-slide="3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <h2 class="section-title">About <span>AADYON</span></h2>
+        <p class="section-subtitle">We are pioneers in robotic technology, developing innovative solutions that bridge
+            the gap between human potential and machine efficiency.</p>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="about.html" class="cta-button">Learn More About Us</a>
+        </div>
+
+    </section>
+
+    <!-- Robots Showcase -->
+    <section class="section" id="robots">
+        <h2 class="section-title">Our <span>Robotic Solutions</span></h2>
+        <p class="section-subtitle">Explore our diverse range of robotic systems designed for various applications and
+            industries.</p>
+
+        <div class="robots-grid">
+            <!-- Robot 1 -->
+            <div class="robot-card">
+                <img src="Dog.jpeg" alt="Industrial Robot" class="robot-img">
+                <div class="robot-info">
+                    <h3>AXIS-5000</h3>
+                    <p>High-precision industrial robotic arm with 6-axis movement capability, designed for manufacturing
+                        and assembly lines.</p>
+                    <div class="robot-features">
+                        <span class="robot-feature">6-Axis Movement</span>
+                        <span class="robot-feature">Payload: 50kg</span>
+                        <span class="robot-feature">±0.02mm Accuracy</span>
+                    </div>
+                    <a href="products.html" class="cta-button" style="padding: 10px 25px; font-size: 14px;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Robot 2 -->
+            <div class="robot-card">
+                <img src="car.jpeg" alt="Mobile Robot" class="robot-img">
+                <div class="robot-info">
+                    <h3>MOBILUS-7</h3>
+                    <p>Autonomous mobile robot for logistics and warehouse management with advanced navigation and
+                        obstacle avoidance.</p>
+                    <div class="robot-features">
+                        <span class="robot-feature">Autonomous Navigation</span>
+                        <span class="robot-feature">500kg Capacity</span>
+                        <span class="robot-feature">24/7 Operation</span>
+                    </div>
+                    <a href="products.html" class="cta-button" style="padding: 10px 25px; font-size: 14px;">View Details</a>
+                </div>
+            </div>
+
+            <!-- Robot 3 -->
+            <div class="robot-card">
+                <img src="carrobo.jpeg" alt="Humanoid Robot" class="robot-img">
+                <div class="robot-info">
+                    <h3>HUMAN-X1</h3>
+                    <p>Advanced humanoid robot designed for research, customer service, and human-robot interaction
+                        studies.</p>
+                    <div class="robot-features">
+                        <span class="robot-feature">Human-like Movement</span>
+                        <span class="robot-feature">Voice Recognition</span>
+                        <span class="robot-feature">Facial Expressions</span>
+                    </div>
+                    <a href="products.html" class="cta-button" style="padding: 10px 25px; font-size: 14px;">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="products.html" class="cta-button">View All Robots</a>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="section" id="technology">
+        <h2 class="section-title">Our <span>Technologies</span></h2>
+        <p class="section-subtitle">We utilize cutting-edge technologies to power our robotic solutions and deliver
+            exceptional performance.</p>
+
+        <div class="tech-container">
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Artificial Intelligence</h3>
+                <p>Advanced machine learning algorithms that enable adaptive learning, pattern recognition, and
+                    decision-making capabilities.</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h3>Computer Vision</h3>
+                <p>High-resolution 3D vision systems with object recognition, depth perception, and real-time
+                    environmental mapping.</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fas fa-hands-helping"></i>
+                </div>
+                <h3>Collaborative Robotics</h3>
+                <p>Safe human-robot interaction systems with force sensing, speed monitoring, and intuitive programming
+                    interfaces.</p>
+            </div>
+
+            <div class="tech-card">
+                <div class="tech-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Power Systems</h3>
+                <p>High-efficiency battery and power management systems for extended operation and rapid charging
+                    capabilities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <h2 class="section-title">Contact <span>Us</span></h2>
+        <p class="section-subtitle">Get in touch with our team to discuss how robotic solutions can transform your
+            operations.</p>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Our Location(Main Address):</h3>
+                        <p>D.No. 14/120/33, Zamzam Garden, Makkinampatti<br>Pollachi - 642003</p>
+                        <h3>Corporate Address:</h3>
+                        <p>#x83, 3rd stree, Crosscut road<br>Gandhipuram, Coimabatore - 12</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Phone Number</h3>
+                        <p>+91 6374828104, 9360985047<br>Mon-Fri: 9am-6pm PST</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Email Address</h3>
+                        <p>aadyonrobotics@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Your Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" class="form-input" placeholder="Your Email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Subject">
+                    </div>
+
+                    <div class="form-group">
+                        <textarea class="form-input" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="cta-button" style="width: 100%;">
+                        <i class="fas fa-paper-plane" style="margin-right: 8px;"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>AADYON</h3>
+                <p>Leading the future of robotics with innovative solutions that enhance productivity, safety, and
+                    efficiency across industries worldwide.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#robots"><i class="fas fa-chevron-right"></i> Our Robots</a></li>
+                    <li><a href="#technology"><i class="fas fa-chevron-right"></i> Technology</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Industrial Automation</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Robotic Consulting</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Custom Solutions</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Maintenance & Support</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Training Programs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter to get the latest updates on robotic technologies and industry trends.
+                </p>
+                <div class="form-group" style="margin-top: 20px;">
+                    <input type="email" class="form-input" placeholder="Enter your email">
+                    <button class="cta-button" style="width: 100%; margin-top: 10px; padding: 12px;">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2023 AADYON. All Rights Reserved. | Designed with <i class="fas fa-heart"
+                    style="color: var(--primary-yellow);"></i> for the future of robotics</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

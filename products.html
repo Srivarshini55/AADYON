@@ -1,0 +1,124 @@
+<!-- products.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AADYON - Robotic Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Iceland&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header>
+        <div class="logo">
+            <div class="logo-icon"><img src="logo.jpeg" alt="" height="50" width="50" style="border-radius: 50px;"></div>
+            <div class="logo-text">AADYON</div>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+        <nav>
+            <ul id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html" class="active">Robots</a></li>
+                <li><a href="index.html#technology">Technology</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section" style="padding-top: 150px;">
+        <h2 class="section-title">Our <span>Robotic Solutions</span></h2>
+        <p class="section-subtitle">Explore our diverse range of robotic systems designed for various applications and industries.</p>
+
+        <div class="robots-grid" style="margin-top: 3rem;">
+            <!-- Robot 1 -->
+            <div class="robot-card">
+                <img src="Dog.jpeg" alt="AXIS-5000" class="robot-img">
+                <div class="robot-info">
+                    <h3>AXIS-5000</h3>
+                    <p>MechDog is a tiny but powerful robot dog equipped with an ESP32 controller and 8 high-speed coreless serovs. Its advanced inverse kinematics algorithms give it impressive agility and movement 
+                        capabilities. Additionally, MechDog integrates expansion ports for ultrasonic sensors, IMU sensors, and other sensors. It support programming in Python, Scratch and Arduino. Extensive learning and development
+                        resources are provided to help you easily embark on the journey of robotic dog development.
+                    </p>
+                    <div class="robot-features">
+                        <span class="robot-feature">6-Axis Movement</span>
+                        <span class="robot-feature">Payload: 50kg</span>
+                        <span class="robot-feature">±0.02mm Accuracy</span>
+                    </div>
+                    <a href="#" class="cta-button" style="padding: 10px 25px; font-size: 14px;">View Details</a>
+                </div>
+            </div>
+            <!-- Robot 2 -->
+            <div class="robot-card">
+                <img src="car.jpeg" alt="MOBILUS-7" class="robot-img">
+                <div class="robot-info">
+                    <h3>MOBILUS-7</h3>
+                    <p>JetAuto is equipped with lidar, which supports path planning, fixed-point navigation, navigation and obstacle avoidance, multiple
+                        algorithm mapping, and realizes radarguard and radar tracking functions.
+                    </p>
+                    <div class="robot-features">
+                        <span class="robot-feature">Autonomous Navigation</span>
+                        <span class="robot-feature">500kg Capacity</span>
+                        <span class="robot-feature">24/7 Operation</span>
+                    </div>
+                    <a href="#" class="cta-button" style="padding: 10px 25px; font-size: 14px;">View Details</a>
+                </div>
+            </div>
+            <!-- Robot 3 -->
+            <div class="robot-card">
+                <img src="carrobo.jpeg" alt="HUMAN-X1" class="robot-img">
+                <div class="robot-info">
+                    <h3>HUMAN-X1</h3>
+                    <p>ArmPi Pro uses OpenCV as the image processing library and can use the First Vision HD camera to carry out color recognition and coordinate positioning of
+                        marked items, thereby realizing artifical intelligence projects such as color block sorting, target tracking and visual line patrol.</p>
+                    <div class="robot-features">
+                        <span class="robot-feature">Human-like Movement</span>
+                        <span class="robot-feature">Voice Recognition</span>
+                        <span class="robot-feature">Facial Expressions</span>
+                    </div>
+                    <a href="#" class="cta-button" style="padding: 10px 25px; font-size: 14px;">View Details</a>
+                </div>
+            </div>
+            <!-- Robot 4 (extra) -->
+            <div class="robot-card">
+                <img src="human.jpeg" alt="MEDI-ASSIST" class="robot-img">
+                <div class="robot-info">
+                    <h3>MEDI-ASSIST</h3>
+                    <p>AiNex standard is an intelligent humanoid robot built on the Robot Operating System(ROS). It boasts 24 degrees of freedom and is powered by a Raspberry Pi. With self-stabilizing inverse kinematics, AiNex excels in walking, climbing, hurdling, grasping and performing complex movements.
+                        Equipped with a 2DOF AI vision camera and robotic hands that can open or close, AiNex can accomplish tasks like line following, target tracking,
+                        ball shooting, and sorting, transportation, stair climbing, and more, using AI Vision and advanced kinematics. We offer comprehensive 
+                        ROS source code and detailed trtorials to bring your AI scenarios to life.
+                    </p>
+                    <div class="robot-features">
+                        <span class="robot-feature">Face Recognition and Tracking</span>
+                        <span class="robot-feature">Sanitizable Skin</span>
+                        <span class="robot-feature">Fingertip Trajectory Control</span>
+                    </div>
+                    <a href="#" class="cta-button" style="padding: 10px 25px; font-size: 14px;">View Details</a>
+                </div>
+            </div>
+            
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <!-- same footer -->
+        <div class="footer-container">
+            <div class="footer-column"><h3>AADYON</h3><p>Leading the future of robotics with innovative solutions that enhance productivity, safety, and efficiency across industries worldwide.</p><div class="social-icons"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+            <div class="footer-column"><h3>Quick Links</h3><ul class="footer-links"><li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li><li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li><li><a href="products.html"><i class="fas fa-chevron-right"></i> Our Robots</a></li><li><a href="index.html#technology"><i class="fas fa-chevron-right"></i> Technology</a></li><li><a href="index.html#contact"><i class="fas fa-chevron-right"></i> Contact</a></li></ul></div>
+            <div class="footer-column"><h3>Our Services</h3><ul class="footer-links"><li><a href="#"><i class="fas fa-chevron-right"></i> Industrial Automation</a></li><li><a href="#"><i class="fas fa-chevron-right"></i> Robotic Consulting</a></li><li><a href="#"><i class="fas fa-chevron-right"></i> Custom Solutions</a></li><li><a href="#"><i class="fas fa-chevron-right"></i> Maintenance & Support</a></li><li><a href="#"><i class="fas fa-chevron-right"></i> Training Programs</a></li></ul></div>
+            <div class="footer-column"><h3>Newsletter</h3><p>Subscribe to our newsletter to get the latest updates on robotic technologies and industry trends.</p><div class="form-group" style="margin-top: 20px;"><input type="email" class="form-input" placeholder="Enter your email"><button class="cta-button" style="width: 100%; margin-top: 10px; padding: 12px;">Subscribe</button></div></div>
+        </div>
+        <div class="copyright"><p>&copy; 2023 AADYON. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color: var(--primary-yellow);"></i> for the future of robotics</p></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
